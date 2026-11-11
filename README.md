@@ -1,6 +1,6 @@
 # Wayne Sletcher
 
-I build software and hands-on training, from South Africa. I run [Sletcher Systems](https://www.sletchersystems.com), and I build with **Forgeworx**.
+I build software and hands-on training, from South Africa. I run [Sletcher Systems](https://www.sletchersystems.com), and I build with **Forgeworx** ([LinkedIn](https://www.linkedin.com/company/forgeworx-ai/posts/) · [Hugging Face](https://huggingface.co/forgeworx-ai)).
 
 ## Built and running
 
