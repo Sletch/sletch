@@ -4,6 +4,10 @@ I build software and hands-on training, from South Africa. I run [Sletcher Syste
 
 ## Built and running
 
+**[Full Sight](https://www.sletchersystems.com/work/full-sight)** · [code](https://github.com/Sletch/full-sight)<br>
+My first finished piece of free software: a security and network dashboard for one Windows PC, like Task Manager on super-buff mode. It shows every program, open port and connection, and says what each one is. When it finds something worth fixing, it offers the fix, and nothing changes until you confirm it.<br>
+<sub>11 tabs in one window · most fixes can be undone · no account, cloud or database · MIT licence · Windows 10 and 11</sub>
+
 **[Git From Zero To Hero](https://git-lesson.sletchersystems.com)** · [code](https://github.com/banditofsmoke/01-git-and-github)<br>
 A Git course that simulates Git. The sandbox is a small Git engine I wrote, so commits, rebase and reflog behave like the real thing. It ends in an exam graded on the state of your repository, not on what you typed.<br>
 <sub>10 steps · 11 graded tasks · one HTML file, no dependencies</sub>
@@ -15,11 +19,6 @@ A course that won't let you read the answer. Every lesson waits until you commit
 **[The English System](https://esl.sletchersystems.com)**<br>
 An English-learning site I built and run on my own, with paying students. It has readings written for each learner, feedback on their writing, a speaking partner and games, in 15 languages.<br>
 <sub>Next.js · React · TypeScript · Supabase · Vercel</sub>
-
-## In build
-
-**[UTTU](https://www.sletchersystems.com/uttu)**<br>
-An AI assistant that runs on your own computer instead of someone else's cloud. Nothing it does happens until a rule allows it and a record of it is written first. It isn't released yet, and every test it has run is on its page.
 
 ## Open source
 
@@ -38,3 +37,8 @@ An AI assistant that runs on your own computer instead of someone else's cloud. 
 - I build with AI tools, mostly Claude Code, and I'm open about it.
 
 <sub>TypeScript · React · Next.js · Node.js · Python · PostgreSQL · Docker · Kubernetes · Vercel</sub>
+
+## In build
+
+**[UTTU](https://www.sletchersystems.com/uttu)**<br>
+An AI assistant that runs on your own computer instead of someone else's cloud. Nothing it does happens until a rule allows it and a record of it is written first. It isn't released yet, and every test it has run is on its page.
